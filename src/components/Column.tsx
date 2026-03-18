@@ -1,4 +1,5 @@
-import { DragEvent, useState, useMemo } from 'react';
+import type { DragEvent } from 'react';
+import { useState, useMemo } from 'react';
 import { MoreHorizontal, Plus, Trash2 } from 'lucide-react';
 import type { Task, ColumnId } from '../types/kanban';
 import { TaskCard } from './TaskCard';
